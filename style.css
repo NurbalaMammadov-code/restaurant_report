@@ -1,0 +1,53 @@
+ .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 0,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24
+        }
+  
+  
+  @container(max-width:120px){.table-column-120{display: none;}}
+  @container(max-width:240px){.table-column-240{display: none;}}
+  @container(max-width:360px){.table-column-360{display: none;}}
+  @container(max-width:480px){.table-column-480{display: none;}}
+  @container(max-width:600px){.table-column-600{display: none;}}
+  @container(max-width:720px){.table-column-720{display: none;}}
+                       
+
+.table-column-240 {
+  background-color: #e0f2ff; 
+}
+
+
+.mini-chart-row td {
+  border: none !important;
+  background-color: #f9fafb;
+}
+
+
+tbody tr {
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+tbody tr:hover {
+  background-color: #f2f9ff;
+}
+
+
+tbody tr.open {
+  background-color: #e7f1ff !important;
+}
+
+
+
+.text-green-600 { color: #16a34a; }
+.text-red-600 { color: #dc2626; }
+.text-gray-600 { color: #4b5563; }
+
+.bg-green-50 { background-color: #ecfdf5; }
+.bg-red-50 { background-color: #fef2f2; }
+.bg-gray-50 { background-color: #f9fafb; }
+.bg-blue-100 { background-color: #dbeafe; }
+
